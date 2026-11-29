@@ -10,7 +10,9 @@
 <!-- PROJECT LOGO -->
 
 <!-- ABOUT NEONITEV2 -->
-This Repo Serves as a continuation to support/maintain the Neonite V2 Project made by [Kemo](https://github.com/kem0x) for older and newer versions of Fortnite, Neonite Currently Supports 1.7.2 upto latest. 
+This Repo Serves as a continuation to support/maintain the Neonite V2 Project made by [Kemo](https://github.com/kem0x) for older and newer versions of Fortnite, Neonite Currently Supports 1.7.2 upto latest.
+
+(DO NOT USE THIS FOR A MULTIPLAYER PROJECT DUE TO MULTIPLE RCE EXPLOITS UNLESS YOU PLAN ON PATCHING THEM OUT YOUR SELF, NEONITE IS INTENDED FOR SINGLEPLAYER ONLY)
 
 _Neonite is maintained with [Carbon](https://discord.com/invite/X525zyJtaU) in mind, i also recommend you install the latest node version and not LTS to avoid issues when trying to run Neonite_
 
