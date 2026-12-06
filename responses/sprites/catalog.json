@@ -2798,5 +2798,194 @@
       "summonCost": 6750
     },
     "templateId": "ExtractableRelic:yortmelee_variant_a"
+  },
+  "Burdee_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1500
+    },
+    "templateId": "ExtractableRelic:burdee_variant_i"
+  },
+  "Forageable_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1800
+    },
+    "templateId": "ExtractableRelic:forageable_variant_i"
+  },
+  "Knight_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1500
+    },
+    "templateId": "ExtractableRelic:knight_variant_base"
+  },
+  "Nox_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": true,
+      "summonCost": 100
+    },
+    "templateId": "ExtractableRelic:nox_variant_base"
+  },
+  "Bookwyrm_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1250
+    },
+    "templateId": "ExtractableRelic:bookwyrm_variant_base"
+  },
+  "Assassin_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1750
+    },
+    "templateId": "ExtractableRelic:assassin_variant_base"
+  },
+  "Assassin_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 2100
+    },
+    "templateId": "ExtractableRelic:assassin_variant_i"
+  },
+  "Motorhead_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1250
+    },
+    "templateId": "ExtractableRelic:motorhead_variant_base"
+  },
+  "Triage_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1250
+    },
+    "templateId": "ExtractableRelic:triage_variant_base"
+  },
+  "Motorhead_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1500
+    },
+    "templateId": "ExtractableRelic:motorhead_variant_i"
+  },
+  "Commando_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1750
+    },
+    "templateId": "ExtractableRelic:commando_variant_base"
+  },
+  "Knight_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1800
+    },
+    "templateId": "ExtractableRelic:knight_variant_i"
+  },
+  "Nox_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 2100
+    },
+    "templateId": "ExtractableRelic:nox_variant_i"
+  },
+  "Burdee_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1250
+    },
+    "templateId": "ExtractableRelic:burdee_variant_base"
+  },
+  "Triage_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1500
+    },
+    "templateId": "ExtractableRelic:triage_variant_i"
+  },
+  "Forageable_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1500
+    },
+    "templateId": "ExtractableRelic:forageable_variant_base"
+  },
+  "Commando_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 2100
+    },
+    "templateId": "ExtractableRelic:commando_variant_i"
+  },
+  "Infinity_Variant_Base": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 2000
+    },
+    "templateId": "ExtractableRelic:infinity_variant_base"
+  },
+  "Infinity_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 2400
+    },
+    "templateId": "ExtractableRelic:infinity_variant_i"
+  },
+  "Nox_Variant_Special": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 2100
+    },
+    "templateId": "ExtractableRelic:nox_variant_special"
+  },
+  "Bookwyrm_Variant_I": {
+    "_private": false,
+    "_protected": false,
+    "attributes": {
+      "bIsStarter": false,
+      "summonCost": 1500
+    },
+    "templateId": "ExtractableRelic:bookwyrm_variant_i"
   }
 }
