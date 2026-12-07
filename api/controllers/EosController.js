@@ -3039,7 +3039,7 @@ function oauthTokenV1_idToken(account_id) {
 
 
 function oauthv2_refreshToken(sub, dn) {
-  jsonwebtoken.sign({
+  return jsonwebtoken.sign({
     "sub": sub,
     "pfsid": "fn",
     "iss": "http://127.0.0.1:5595/epic/oauth/v2",
