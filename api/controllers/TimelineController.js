@@ -104,7 +104,12 @@ module.exports = {
                                 eventType: "GGL05", //Season 18 Downtime Screen TODM/Logic(full transition plays with this setup but water props dont show, though its all controlled with this flag its just time based)
                                 activeUntil: new Date(Date.now() + 60000).toISOString(),
                                 activeSince: new Date().toISOString(),
-                            }
+                            },
+                            {
+                                eventType: "Ch8S1_Sprites_SeasonStartEnd",
+                                activeUntil: "9999-12-31T23:59:59.999Z",
+                                activeSince: "2021-06-05T14:00:00.000Z"
+                            },
                             /*
                             {
                                 eventType: "EventFlag.WinterBattleBus",
@@ -2070,6 +2075,34 @@ module.exports = {
                 }
             )
         }
+
+        if (config.TigersEyePOI === true) {
+            timeline.channels['client-events']['states'][0]['activeEvents'].push(
+                {
+                    eventType: "EventFlag.Event_OPS", 
+                    activeUntil: "9999-12-01T21:10:00.000Z",
+                    activeSince: "2020-11-21T07:00:00.000Z"
+                },
+            )
+        }
+        if (config.LilUziStrongHoldPOI === true) {
+            timeline.channels['client-events']['states'][0]['activeEvents'].push(
+                {
+                    eventType: "EventFlag.Event_RookGecko", // NiceShark Stage 6
+                    activeUntil: "9999-12-01T21:10:00.000Z",
+                    activeSince: "2020-11-21T07:00:00.000Z"
+                }
+            )
+        }
+        if (config.FriendshipVillaPOI === true) {
+            timeline.channels['client-events']['states'][0]['activeEvents'].push(
+                {
+                    eventType: "EventFlag.Event_Peony_Pizza_Cactus_Bait", // NiceShark Stage 6
+                    activeUntil: "9999-12-01T21:10:00.000Z",
+                    activeSince: "2020-11-21T07:00:00.000Z"
+                }
+            )
+        } 
         if (!requested) {
             const activeEvents = timeline.channels['client-events'].states[0].activeEvents;
             let count = 0;
