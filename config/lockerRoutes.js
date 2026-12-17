@@ -16,6 +16,11 @@ module.exports.routes = {
         controller: 'LockerController',
         skipAssets: false
     },
+    'PATCH /api/locker/v4/:deploymentId/account/:accountId/active-loadout-group': {
+        action: "lockerLoadoutV4",
+        controller: 'LockerController',
+        skipAssets: false
+    },
     'PUT /api/locker/v4/:deploymentId/account/:accountId/loadout-group-preset/index/:presetIndex': {
         action: "lockerGroupPresetV4",
         controller: 'LockerController',
