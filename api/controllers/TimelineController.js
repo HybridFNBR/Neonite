@@ -867,6 +867,12 @@ module.exports = {
                 //"DustyUpdate_C"
                 "DustyUpdate_D", //might make it a config but this is fine for now
                 "EventFlag.Event_S42_Birthday"
+            ],
+
+            "44.10": [
+                "EventFlag.S44_WinterFestTab", //Winterfest Tab 2026
+                "EventFlag.Winterfest_S44_CabinRewards", //Winterfest Cabin Presents 2026
+                "WF_IG_Avail"
             ]
 
         })

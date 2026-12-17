@@ -415,14 +415,16 @@ const winterFest = (accountId, athenprofile) => {
         "AthenaRewardGraph:Winterfest",
         "AthenaRewardGraph:S19_Winterfest",
         "AthenaRewardGraph:s33_winterfest",
-        "AthenaRewardGraph:s39_winterfest"
+        "AthenaRewardGraph:s39_winterfest",
+        "AthenaRewardGraph:s44_winterfest"
     ];
 
     const winterFestKeys = [
         "Token:AthenaWinterfest_Key",
         "Token:Athena_S19_Winterfest_Key",
         "Token:athena_s33_winterfest_key",
-        "Token:athena_s39_winterfest_key"
+        "Token:athena_s39_winterfest_key",
+        "Token:athena_s44_winterfest_key"
     ];
 
     winterFestRewardGraphs.forEach(graph => {
@@ -463,6 +465,25 @@ const winterFest = (accountId, athenprofile) => {
 };
 
 const winterFestPresents = {
+    "44.10": {
+        "ERG.Node.A.1": "AthenaCharacter:Character_PatientBengal",
+        "ERG.Node.A.2": "AthenaCharacter:Character_FoggySnug",
+        "ERG.Node.A.3": "MagpieEntitlementReward:MagpieReward_Snowman_Sprite", 
+        "ERG.Node.A.4": "AthenaBackpack:Backpack_GarlandBouquet",
+        "ERG.Node.A.5": "AthenaBackpack:Backpack_GarlandLeaves",
+        "ERG.Node.A.6": "AthenaPickaxe:Pickaxe_GarlandBouquet",
+        "ERG.Node.A.7": "AthenaPickaxe:Pickaxe_GarlandLeaves",
+        "ERG.Node.A.8": "AthenaGlider:Glider_HolidayLlama",
+        "ERG.Node.A.9": "AthenaSkyDiveContrail:Contrail_SquallTunnel",
+        "ERG.Node.A.10": "AthenaItemWrap:Wrap_GreenLobster",
+        "ERG.Node.A.11": "AthenaDance:Spray_S44WinterFest",
+        "ERG.Node.A.12": "AthenaDance:Spray_S44WinterFest2",
+        "ERG.Node.A.13": [
+            "SparksSong:SID_Placeholder_1025",
+            "AthenaDance:Spray_S44WinterFest3"
+        ],
+        "ERG.Node.B.1": "AthenaDance:Emoticon_S44WinterFest"
+    },
     "39.11": {
         "ERG.Node.A.1": "AthenaCharacter:Character_ChubbyJingle",
         "ERG.Node.A.2": "AthenaCharacter:Character_FrostIron",
