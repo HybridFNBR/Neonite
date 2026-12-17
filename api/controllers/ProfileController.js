@@ -854,7 +854,10 @@ module.exports = {
 						"attributeName": "reward_keys",
 						"attributeValue": [
 							{
-								"static_key_template_id": "Token:athena_s39_winterfest_key",
+								"static_key_template_id": {
+									"33.11": "Token:athena_s33_winterfest_key",
+									"44.10": "Token:athena_s44_winterfest_key"
+								}[version] ?? "Token:athena_s39_winterfest_key",
 								"keys_granted_today": keysGranted,
 								"unlock_keys_used": keysUsed,
 							}
