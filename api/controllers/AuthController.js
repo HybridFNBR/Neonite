@@ -14,13 +14,9 @@ module.exports = {
 		const {version, versionGlobal } = getVersionInfo(req);
 		switch (req.body.grant_type) {
 			case "client_credentials":
-				account.displayName = undefined;
-				account.accountId = undefined;
 				break;
 
 			case "refresh_token":
-				account.displayName = undefined;
-				account.accountId = undefined;
 				break;
 
 			case "password":
@@ -143,8 +139,7 @@ module.exports = {
 	},
 
 	verifyToken: function (req, res) {
-		const JWT = req.headers.authorization.replace("bearer eg1~", "").replace("Bearer eg1~", "")
-		const JWTdecode = jsonwebtoken.decode(JWT)
+		if(account.token == ""){return res.status(401).end()}
 		res.json({
 			"token": req.headers.authorization,
 			"session_id": `${crypto.randomBytes(32).toString("hex")}`,
@@ -152,13 +147,13 @@ module.exports = {
 			"client_id": "ec684b8c687f479fadea3cb2ad83f5c6",
 			"internal_client": true,
 			"client_service": "prod-fn",
-			"account_id": JWTdecode["sub"],
+			"account_id": account.accountId,
 			"expires_in": 2147483647,
 			"expires_at": "9999-12-31T23:59:59.999Z",
 			"auth_method": "authorization_code",
-			"display_name": JWTdecode["sub"],
+			"display_name": account.displayName,
 			"app": "prod-fn",
-			"in_app_id": JWTdecode["sub"],
+			"in_app_id": account.accountId,
 			"device_id": "89776e294d5c27ba1ef4e59fab402ea7",
 			"scope": [
 				"basic_profile",
